@@ -1,5 +1,6 @@
-### A fantasy paragraph game made for Lab 5 of the DHMA ###
-<img width="1080" height="2400" alt="1" src="https://github.com/user-attachments/assets/94c8397f-4b93-44a0-8cb1-6e63c0b2994e" />
-<img width="1080" height="2400" alt="2" src="https://github.com/user-attachments/assets/e3f48c5d-afb1-4a2b-853e-1c6a9f80cb94" />
-<img width="1080" height="2400" alt="3" src="https://github.com/user-attachments/assets/b8722bd5-683e-47a0-9d3e-468a117c8bfc" />
-<img width="1080" height="2400" alt="4" src="https://github.com/user-attachments/assets/b94d8ae2-ce05-48a5-a82e-a89bf1ab5484" />
+# A fantasy paragraph game made for Lab 7 of the DHMA #
+## Networked combat extension built on top of the Lab 5 fantasy paragraph game. ##
+## Run `node server/myserver.js` alongside `npx expo start` ##
+<img width="1080" height="2400" alt="1" src="https://github.com/user-attachments/assets/d14af1cb-76ef-4ae9-abc7-763ff5588b46" />
+<img width="1080" height="2400" alt="2" src="https://github.com/user-attachments/assets/a7cc388c-2a24-44ac-a5c7-ffd6f7dd4d83" />
+<img width="1080" height="2400" alt="3" src="https://github.com/user-attachments/assets/930cacc7-f1a3-4838-9501-0620fe077d20" />
