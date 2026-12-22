@@ -1,0 +1,83 @@
+{
+  "app": {
+    "title": "Shadow Crypts"
+  },
+  "welcome": {
+    "namePlaceholder": "Enter your name...",
+    "defaultName": "Traveler",
+    "selectClass": "Choose your class",
+    "preview": "Hello, {playerName}! As a {characterClass}, you start with {hp} hit points.",
+    "toggleLanguage": "Language: English (Switch to Türkçe)",
+    "toggleThemeToDark": "Theme: Light (Switch to Dark)",
+    "toggleThemeToLight": "Theme: Dark (Switch to Light)",
+    "startGame": "Begin Adventure"
+  },
+  "classes": {
+    "warrior": "Warrior",
+    "mage": "Mage",
+    "rogue": "Rogue"
+  },
+  "items": {
+    "sword": "Iron Sword",
+    "staff": "Oak Staff",
+    "dagger": "Steel Dagger",
+    "potion": "Healing Potion",
+    "rustyKey": "Rusty Key",
+    "ancientRelic": "Ancient Relic"
+  },
+  "hud": {
+    "hp": "HP: {hp}/{maxHp}",
+    "inventory": "Inventory: {inventory}",
+    "emptyInventory": "Empty"
+  },
+  "game": {
+    "langBtn": "EN / TR",
+    "themeBtn": "Theme",
+    "menuBtn": "Menu",
+    "restartBtn": "Play Again",
+    "requiresItem": "(Requires: {item})"
+  },
+  "story": {
+    "start": {
+      "title": "The Cavern Gate",
+      "text": "Hello, {playerName}! You have {hp} hit points as you stand before the Shadow Crypts. A flickering tunnel lies ahead, and an overgrown shrine sits to the left.",
+      "choiceTunnel": "Enter the torchlit tunnel",
+      "choiceShrine": "Inspect the overgrown shrine"
+    },
+    "shrine": {
+      "title": "Mossy Shrine",
+      "text": "Behind cracked stone, {playerName} discovers a glowing crimson vial. Your current health is {hp}/{maxHp}.",
+      "choiceDrink": "Drink it now (+15 HP) and enter the tunnel",
+      "choicePack": "Store the Healing Potion and enter the tunnel"
+    },
+    "torchTunnel": {
+      "title": "Goblin Ambush",
+      "text": "A cavern goblin leaps from the dark! As a {characterClass} with {hp} hit points, you must react quickly.",
+      "choiceFight": "Charge head-on (-25 HP)",
+      "choiceSneak": "Slip past along the narrow ledge (-10 HP, grab Rusty Key)"
+    },
+    "combat": {
+      "title": "Aftermath of the Clash",
+      "text": "You strike the goblin down, bruised but standing with {hp} hit points. A heavy key glints beside it.",
+      "choiceLoot": "Take the Rusty Key and proceed to the vault"
+    },
+    "vault": {
+      "title": "The Sealed Vault",
+      "text": "{playerName} reaches an ironbound chest deep in the crypt. You have {hp} hit points remaining.",
+      "choiceUnlock": "Unlock the chest with the Rusty Key",
+      "choiceForce": "Force the rusted lock open (-30 HP)"
+    },
+    "endingVictory": {
+      "title": "Victory!",
+      "text": "{playerName} the {characterClass} escapes the Shadow Crypts with {hp} hit points and carrying: {inventory}."
+    },
+    "endingCursed": {
+      "title": "Battered Escape",
+      "text": "A poison dart grazes you as the lid snaps open, leaving {playerName} with {hp} hit points. You stumble back to daylight empty-handed."
+    },
+    "endingDefeat": {
+      "title": "Defeat...",
+      "text": "{playerName} collapses at 0 hit points. The Shadow Crypts claim another {characterClass}."
+    }
+  }
+}

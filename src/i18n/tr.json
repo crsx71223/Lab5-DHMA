@@ -1,0 +1,83 @@
+{
+  "app": {
+    "title": "Gölge Mahzenleri"
+  },
+  "welcome": {
+    "namePlaceholder": "Adını gir...",
+    "defaultName": "Gezgin",
+    "selectClass": "Sınıfını seç",
+    "preview": "Merhaba, {playerName}! Bir {characterClass} olarak {hp} can puanıyla başlıyorsun.",
+    "toggleLanguage": "Dil: Türkçe (İngilizceye geç)",
+    "toggleThemeToDark": "Tema: Açık (Koyu temaya geç)",
+    "toggleThemeToLight": "Tema: Koyu (Açık temaya geç)",
+    "startGame": "Maceraya Başla"
+  },
+  "classes": {
+    "warrior": "Savaşçı",
+    "mage": "Büyücü",
+    "rogue": "Haydut"
+  },
+  "items": {
+    "sword": "Demir Kılıç",
+    "staff": "Meşe Asa",
+    "dagger": "Çelik Hançer",
+    "potion": "İyileşme İksiri",
+    "rustyKey": "Paslı Anahtar",
+    "ancientRelic": "Kadim Yadigar"
+  },
+  "hud": {
+    "hp": "Can: {hp}/{maxHp}",
+    "inventory": "Envanter: {inventory}",
+    "emptyInventory": "Boş"
+  },
+  "game": {
+    "langBtn": "TR / EN",
+    "themeBtn": "Tema",
+    "menuBtn": "Menü",
+    "restartBtn": "Tekrar Oyna",
+    "requiresItem": "(Gerekli: {item})"
+  },
+  "story": {
+    "start": {
+      "title": "Mağara Kapısı",
+      "text": "Merhaba, {playerName}! Gölge Mahzenleri'nin önünde dururken {hp} can puanın var. İleride meşalelerle aydınlanan bir tünel, solda ise sarmaşıklarla kaplı bir sunak bulunuyor.",
+      "choiceTunnel": "Meşaleli tünele gir",
+      "choiceShrine": "Sarmaşıklı sunağı incele"
+    },
+    "shrine": {
+      "title": "Yosunlu Sunak",
+      "text": "Çatlak taşın arkasında {playerName} parlayan kızıl bir şişe buluyor. Mevcut sağlığın {hp}/{maxHp}.",
+      "choiceDrink": "Hemen iç (+15 Can) ve tünele gir",
+      "choicePack": "İyileşme İksirini çantana koy ve tünele gir"
+    },
+    "torchTunnel": {
+      "title": "Goblin Pususu",
+      "text": "Karanlıktan bir mağara goblini fırlıyor! {hp} can puanına sahip bir {characterClass} olarak hızlı tepki vermelisin.",
+      "choiceFight": "Doğrudan saldır (-25 Can)",
+      "choiceSneak": "Dar çıkıntıdan sessizce süzül (-10 Can, Paslı Anahtarı al)"
+    },
+    "combat": {
+      "title": "Çarpışma Sonrası",
+      "text": "Goblini yere seriyorsun; yaralı ama {hp} can puanıyla hâlâ ayaktasın. Yanında ağır bir anahtar parlıyor.",
+      "choiceLoot": "Paslı Anahtarı al ve mahzene ilerle"
+    },
+    "vault": {
+      "title": "Mühürlü Mahzen",
+      "text": "{playerName}, mahzenin derinliklerinde demir kuşaklı bir sandığa ulaşıyor. Kalan can puanın: {hp}.",
+      "choiceUnlock": "Sandığı Paslı Anahtarla aç",
+      "choiceForce": "Paslı kilidi zorlayarak kır (-30 Can)"
+    },
+    "endingVictory": {
+      "title": "Zafer!",
+      "text": "{characterClass} {playerName}, {hp} can puanı ve şu eşyalarla Gölge Mahzenleri'nden kaçmayı başarıyor: {inventory}."
+    },
+    "endingCursed": {
+      "title": "Yaralı Kaçış",
+      "text": "Kapak açılırken fırlayan zehirli bir ok seni sıyırıyor ve {playerName} {hp} can puanıyla kalıyor. Eli boş bir şekilde gün ışığına doğru sendeliyorsun."
+    },
+    "endingDefeat": {
+      "title": "Yenilgi...",
+      "text": "{playerName} 0 can puanıyla yere yığılıyor. Gölge Mahzenleri bir {characterClass} daha yutuyor."
+    }
+  }
+}
