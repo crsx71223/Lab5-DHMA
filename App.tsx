@@ -6,11 +6,14 @@ import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { CharacterProvider, useCharacter } from './src/context/CharacterContext';
 import { LanguageProvider } from './src/context/LanguageContext';
 import { ThemeProvider, useTheme } from './src/context/ThemeContext';
+import CombatScreen from './src/screens/CombatScreen';
 import GameScreen from './src/screens/GameScreen';
 import WelcomeScreen from './src/screens/WelcomeScreen';
 
+type Screen = 'welcome' | 'game' | 'combat';
+
 function AppContent() {
-  const [screen, setScreen] = useState<'welcome' | 'game'>('welcome');
+  const [screen, setScreen] = useState<Screen>('welcome');
   const { mode, colors } = useTheme();
   const { resetCharacter } = useCharacter();
 
@@ -19,13 +22,23 @@ function AppContent() {
     setScreen('game');
   };
 
+  const backgroundColor = screen === 'combat' ? '#121612' : colors.background;
+  const barStyle = screen === 'combat' || mode === 'dark' ? 'light' : 'dark';
+
   return (
-    <SafeAreaView style={[styles.safe, { backgroundColor: colors.background }]}>
-      <StatusBar style={mode === 'dark' ? 'light' : 'dark'} />
-      {screen === 'welcome' ? (
-        <WelcomeScreen onStart={handleStart} />
-      ) : (
+    <SafeAreaView style={[styles.safe, { backgroundColor }]}>
+      <StatusBar style={barStyle} />
+      {screen === 'welcome' && (
+        <WelcomeScreen
+          onStart={handleStart}
+          onOpenCombat={() => setScreen('combat')}
+        />
+      )}
+      {screen === 'game' && (
         <GameScreen onBackToMenu={() => setScreen('welcome')} />
+      )}
+      {screen === 'combat' && (
+        <CombatScreen onBackToMenu={() => setScreen('welcome')} />
       )}
     </SafeAreaView>
   );

@@ -10,9 +10,13 @@ const CLASSES: CharacterClass[] = ['warrior', 'mage', 'rogue'];
 
 interface WelcomeScreenProps {
   onStart: () => void;
+  onOpenCombat: () => void;
 }
 
-export default function WelcomeScreen({ onStart }: WelcomeScreenProps) {
+export default function WelcomeScreen({
+  onStart,
+  onOpenCombat,
+}: WelcomeScreenProps) {
   const { t } = useAppTranslation();
   const { toggleLanguage } = useLanguage();
   const { mode, colors, toggleTheme } = useTheme();
@@ -98,6 +102,15 @@ export default function WelcomeScreen({ onStart }: WelcomeScreenProps) {
       >
         <Text style={[styles.buttonText, { color: colors.buttonText }]}>
           {t('welcome.startGame')}
+        </Text>
+      </TouchableOpacity>
+
+      <TouchableOpacity
+        style={[styles.button, { backgroundColor: colors.danger }]}
+        onPress={onOpenCombat}
+      >
+        <Text style={[styles.buttonText, { color: colors.buttonText }]}>
+          Combat Arena (Lab 7)
         </Text>
       </TouchableOpacity>
     </View>
